@@ -1,2 +1,2 @@
 # unplugit
-Unplug Get the Freedom
+Unplugit and Get the Freedom
